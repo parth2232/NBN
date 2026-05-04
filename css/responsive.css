@@ -1,0 +1,182 @@
+/* ========== TABLET ========== */
+@media (max-width: 1024px) {
+    .container { padding: 0 24px; }
+    .nav-menu { gap: 20px; }
+    .nav-menu a { font-size: 14px; }
+    
+    .hero-floating-cards { display: none; }
+    
+    .why-grid,
+    .testimonials-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .coverage-content { gap: 40px; }
+    
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+    }
+    
+    .service-panel {
+        flex: 0 0 400px;
+        padding: 32px;
+    }
+    
+    .contact-card {
+        padding: 40px;
+    }
+    
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+}
+
+/* ========== MOBILE ========== */
+@media (max-width: 768px) {
+    .nav-menu {
+        position: fixed;
+        top: 70px;
+        right: -100%;
+        width: 80%;
+        max-width: 320px;
+        height: calc(100vh - 70px);
+        background: var(--dark-2);
+        flex-direction: column;
+        padding: 40px 32px;
+        gap: 24px;
+        transition: right 0.4s ease;
+        align-items: flex-start;
+        border-left: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .nav-menu.active { right: 0; }
+    .mobile-toggle { display: flex; }
+
+    .hero { padding: 100px 24px 60px; }
+    .hero-cta {
+        flex-direction: column;
+        width: 100%;
+        max-width: 300px;
+        margin: 0 auto;
+    }
+    .hero-cta .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .intro-section { padding: 80px 0; }
+    .marquee-track span { font-size: 18px; }
+
+    .horizontal-header { padding: 60px 24px 40px; }
+    .horizontal-wrapper {
+        height: auto;
+        position: relative;
+        padding: 20px 0 40px;
+    }
+    .horizontal-track {
+        flex-direction: column;
+        padding: 0 24px;
+        gap: 24px;
+    }
+    .service-panel {
+        flex: 1 1 auto;
+        width: 100%;
+        min-height: auto;
+        padding: 32px;
+    }
+    .horizontal-progress { display: none; }
+
+    .stats-section,
+    .process-section,
+    .why-section,
+    .coverage-section,
+    .testimonials-section,
+    .faq-section,
+    .contact-section {
+        padding: 80px 0;
+    }
+
+    .section-header { margin-bottom: 50px; }
+
+    .stats-grid,
+    .why-grid,
+    .testimonials-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stat-card .stat-number { font-size: 3rem; }
+
+    .process-timeline { padding-left: 50px; }
+    .timeline-dot { left: -54px; }
+    .timeline-line,
+    .timeline-progress { left: 18px; }
+    .timeline-content { padding: 24px; }
+
+    .coverage-content { grid-template-columns: 1fr; }
+    .map-container { height: 350px; }
+    .map-pulse { width: 150px; height: 150px; }
+
+    .contact-card { padding: 32px 24px; }
+    .contact-form { grid-template-columns: 1fr; }
+
+    .faq-question { padding: 20px; font-size: 16px; }
+    .faq-answer p { padding: 0 20px 20px; }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    .footer-legal {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* ========== SMALL MOBILE ========== */
+@media (max-width: 480px) {
+    .container { padding: 0 20px; }
+    .hero-title { font-size: 2.5rem; }
+    .section-title { font-size: 2rem; }
+    .service-panel { padding: 28px 24px; }
+    .service-panel h3 { font-size: 24px; }
+    .panel-icon { font-size: 32px; }
+    .stat-card .stat-number { font-size: 2.5rem; }
+    .contact-card { padding: 32px 20px; border-radius: 20px; }
+    .map-label { bottom: 30px; font-size: 16px; }
+    .map-pin { width: 60px; height: 60px; font-size: 24px; }
+}
+
+/* ========== TABLET ========== */
+@media (max-width: 1024px) {
+    /* ... your existing rules ... */
+    
+    .hero {
+        padding: 120px 24px 120px;
+    }
+}
+
+/* ========== MOBILE ========== */
+@media (max-width: 768px) {
+    /* ... your existing rules ... */
+    
+    .hero { 
+        padding: 100px 24px 100px;
+    }
+    
+    .scroll-indicator {
+        display: none;  /* hide on mobile to prevent overlap */
+    }
+}
+
+/* Hide scroll indicator on short screens */
+@media (max-height: 700px) {
+    .scroll-indicator {
+        display: none;
+    }
+}
